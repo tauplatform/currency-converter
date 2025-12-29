@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/public/css/style.css">
+  <style>
+    .loading-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      text-align: center;
+    }
+    
+    .spinner {
+      width: 50px;
+      height: 50px;
+      border: 5px solid rgba(255,255,255,0.3);
+      border-radius: 50%;
+      border-top-color: white;
+      animation: spin 1s ease-in-out infinite;
+      margin: 20px 0;
+    }
+    
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    
+    .loading-text {
+      font-size: 18px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="loading-container">
+    <h1>💰 Currency Converter</h1>
+    <div class="spinner"></div>
+    <div class="loading-text">Загружаем актуальные курсы валют...</div>
+    <div class="loading-subtext">Это займет всего несколько секунд</div>
+  </div>
+  
+  <script>
+    // Автоматическое обновление через 5 секунд, если что-то пошло не так
+    setTimeout(function() {
+      window.location.reload();
+    }, 5000);
+  </script>
+</body>
+</html>

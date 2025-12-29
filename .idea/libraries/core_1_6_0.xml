@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="core-1.6.0">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bin/tmp/.m2/core-1.6.0/annotations.zip!/" />
+      <root url="jar://$PROJECT_DIR$/bin/tmp/.m2/core-1.6.0/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

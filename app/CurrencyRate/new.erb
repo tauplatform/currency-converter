@@ -1,0 +1,42 @@
+<div class="border d-flex justify-content-between">
+  <a href="<%= url_for :action => :index %>" class="m-1 btn btn-secondary btn-sm">Cancel</a>
+
+  <h3>New <%= @currencyrate.title %></h3>
+
+</div>
+
+<div class="container-fluid">
+
+  <form method="POST" action="<%= url_for :action => :create %>">
+    <input type="hidden" name="id" value="<%= @currencyrate.object %>"/>
+
+    
+        <div class="form-group">
+          <label for="currencyrate[base_currency]">Base currency</label>
+          <input type="text" id="currencyrate[base_currency]" name="currencyrate[base_currency]" <%=
+          placeholder("Base currency") %> class="form-control" />
+        </div>
+    
+        <div class="form-group">
+          <label for="currencyrate[target_currency]">Target currency</label>
+          <input type="text" id="currencyrate[target_currency]" name="currencyrate[target_currency]" <%=
+          placeholder("Target currency") %> class="form-control" />
+        </div>
+    
+        <div class="form-group">
+          <label for="currencyrate[rate]">Rate</label>
+          <input type="text" id="currencyrate[rate]" name="currencyrate[rate]" <%=
+          placeholder("Rate") %> class="form-control" />
+        </div>
+    
+        <div class="form-group">
+          <label for="currencyrate[last_updated]">Last updated</label>
+          <input type="text" id="currencyrate[last_updated]" name="currencyrate[last_updated]" <%=
+          placeholder("Last updated") %> class="form-control" />
+        </div>
+    
+
+    <button type="submit" class="btn btn-success btn-block">Create</button>
+  </form>
+
+</div>

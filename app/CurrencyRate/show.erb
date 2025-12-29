@@ -1,0 +1,53 @@
+<div class="border d-flex justify-content-between">
+  <a href="<%= url_for :action => :index %>" class="m-1 btn btn-secondary btn-sm">Back</a>
+
+  <h3><%= @currencyrate.base_currency %></h3>
+
+  <a href="<%= url_for :action => :edit, :id => @currencyrate.object %>" class="m-1 btn btn-primary btn-sm">Edit</a>
+
+</div>
+
+<div class="container-fluid p-1">
+
+  <ul class="list-group">
+    
+      <li class="list-group-item">
+        <div class="row">
+          <div class="col-6">
+            <span><strong>BaseCurrency</strong></span>
+          </div>
+          <div class="col-6"><%= @currencyrate.base_currency %></div>
+        </div>
+      </li>
+    
+      <li class="list-group-item">
+        <div class="row">
+          <div class="col-6">
+            <span><strong>TargetCurrency</strong></span>
+          </div>
+          <div class="col-6"><%= @currencyrate.target_currency %></div>
+        </div>
+      </li>
+    
+      <li class="list-group-item">
+        <div class="row">
+          <div class="col-6">
+            <span><strong>Rate</strong></span>
+          </div>
+          <div class="col-6"><%= @currencyrate.rate %></div>
+        </div>
+      </li>
+    
+      <li class="list-group-item">
+        <div class="row">
+          <div class="col-6">
+            <span><strong>LastUpdated</strong></span>
+          </div>
+          <div class="col-6"><%= @currencyrate.last_updated %></div>
+        </div>
+      </li>
+    
+  </ul>
+
+
+</div>

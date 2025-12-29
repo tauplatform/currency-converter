@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="annotation-experimental-1.1.0">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bin/tmp/.m2/annotation-experimental-1.1.0/classes.jar!/" />
+      <root url="jar://$PROJECT_DIR$/bin/tmp/.m2/annotation-experimental-1.1.0/lint.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

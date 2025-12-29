@@ -1,0 +1,33 @@
+<div class="app-container">
+  <header class="app-header">
+    <h6>💰 Currency Converter</h1>
+    <div class="last-update">
+      <% if @rates.first %>
+        <% last_update_local = Time.parse(@rates.first.last_updated).getlocal %>
+        Rates updated: <%= last_update_local.strftime('%Y-%m-%d %H:%M') %>
+      <% end %>
+    </div>
+  </header>
+  
+  <div class="currency-list">
+    <% @rates.each do |rate| %>
+    <div class="currency-item">
+      <div class="currency-flag" data-currency="<%= rate.target_currency %>"><%= rate.target_currency %></div>
+      <div class="currency-info">
+        <div class="currency-code"><%= rate.base_currency %>/<%= rate.target_currency %> 1:<%= sprintf('%.4f', rate.rate) %></div>
+      </div>
+    </div>
+    <% end %>
+  </div>
+</div>
+
+<script type="text/javascript">
+  document.addEventListener('DOMContentLoaded', function() {
+    var flags = window.currencyFlags || {};
+    document.querySelectorAll('.currency-flag').forEach(function(el) {
+      var code = el.getAttribute('data-currency');
+
+      el.textContent = flags[code] || '🏳️';
+    });
+  });
+</script>

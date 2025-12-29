@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "start-rhosimulator",
+      "type": "shell",
+      "command": "sh",
+      "args": ["-c", "rake run:rhosimulator & node .vscode/wait-for-ready.js"],
+      "isBackground": false
+    }
+  ]
+}

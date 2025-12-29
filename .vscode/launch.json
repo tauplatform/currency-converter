@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Rhodes App",
+      "type": "rho",
+      "request": "attach",
+      "host": "127.0.0.1",
+      "port": 9000,
+      "preLaunchTask": "start-rhosimulator"
+    }
+  ]
+}
